@@ -86,3 +86,7 @@ public/
 - Editorial mood photographs shown in the five-moment story are AI-generated for storytelling and clearly labelled across the site.
 - No fake customer reviews, third-party certificate numbers, or artificial scarcity timers are included.
 - The enquiry drawer runs as a client-side preview flow without sending live emails.
+
+Image:
+
+<img width="1469" height="785" alt="Web" src="https://github.com/user-attachments/assets/42d5dcf7-97ec-4e0d-aa5c-4dc90e57c839" />
